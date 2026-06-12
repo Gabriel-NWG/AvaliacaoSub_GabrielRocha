@@ -1,0 +1,233 @@
+/* Reset básico e tipografia */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #121212; /* Tema Gamer Escuro */
+    color: #e0e0e0;
+    line-height: 1.6;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Estrutura de Cabeçalho e Navegação */
+header {
+    background-color: #282a36;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 4px solid #00ffcc;
+}
+
+header img {
+    max-width: 520px;
+}
+
+header h1 {
+    color: #00ffcc;
+    margin-top: 10px;
+    text-transform: uppercase;
+}
+
+nav {
+    background-color: #282a36;
+    padding: 15px;
+}
+
+nav ul {
+    list-style: none;
+    text-align: center;
+}
+
+nav li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #00ffcc;
+}
+
+/* Layout com Floats (Desktop) */
+aside {
+    float: left;
+    width: 25%;
+    background-color: #1e1e2f;
+    padding: 20px;
+    min-height: 800px;
+}
+
+main {
+    float: right;
+    width: 75%;
+    padding: 20px;
+}
+
+/* Estilos de Textos e Artigos */
+aside h2 {
+    color: #00ffcc;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #444;
+    padding-bottom: 5px;
+}
+
+aside ul {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+aside a {
+    color: #b0b0b0;
+    text-decoration: none;
+}
+
+aside a:hover {
+    color: #00ffcc;
+}
+
+article {
+    background-color: #1e1e2f;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 5px;
+}
+
+article h2 {
+    color: #00ffcc;
+    margin-bottom: 15px;
+}
+
+figure {
+    text-align: center;
+    margin-top: 20px;
+}
+
+figure img {
+    max-width: 100%;
+    border-radius: 5px;
+    border: 2px solid #00ffcc;
+}
+
+figcaption {
+    font-style: italic;
+    color: #888;
+    margin-top: 10px;
+    font-size: 0.9rem;
+}
+
+/* Estilos do Formulário (Sem divs) */
+form fieldset {
+    border: none;
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #00ffcc;
+}
+
+.check-label {
+    display: inline-block;
+    color: #e0e0e0;
+}
+
+form input, form select, form textarea {
+    padding: 10px;
+    margin-top: 5px;
+    background-color: #282a36;
+    border: 1px solid #444;
+    border-radius: 4px;
+    color: #fff;
+    font-family: inherit;
+}
+
+form input[type="checkbox"] {
+    width: auto;
+    margin-right: 10px;
+}
+
+button {
+    margin-top: 25px;
+    padding: 12px 20px;
+    background-color: #00ffcc;
+    color: #121212;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1.1rem;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+
+button:hover {
+    background-color: #00ccaa;
+}
+
+/* Seção de Confirmação */
+#confirmacaoDados {
+    margin-top: 40px;
+    padding: 25px;
+    background-color: #282a36;
+    border-left: 5px solid #00ffcc;
+}
+
+#confirmacaoDados p {
+    margin-bottom: 10px;
+}
+
+#confirmacaoDados span {
+    color: #00ffcc;
+}
+
+/* Rodapé */
+footer {
+    clear: both; /* Limpa os floats */
+    background-color: #1e1e2f;
+    text-align: center;
+    padding: 20px;
+    border-top: 4px solid #00ffcc;
+}
+
+footer ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+footer li {
+    display: inline;
+    margin: 0 10px;
+}
+
+footer a {
+    color: #00ffcc;
+    text-decoration: none;
+}
+
+/* ====================================================
+   III. REQUISITOS DE RESPONSIVIDADE (Conforme a Prova) 
+   ==================================================== */
+@media(max-width: 768px) {
+    aside, main {
+        float: none; /* Remoção de qualquer float */
+        width: 100%; /* Largura estrutural para 100% */
+    }
+
+    nav li {
+        display: block; /* Empilhamento vertical de links */
+        margin: 10px 0;
+    }
+}
